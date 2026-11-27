@@ -1,5 +1,5 @@
 import type { LucideIcon } from "lucide-react";
-import { BadgePercent, Baby, Coins, Sparkles, Store, Tag, Truck, Zap } from "lucide-react";
+import { BadgePercent, Baby, Coins, CreditCard, Gift, Laptop, Percent, Sparkles, Store, Tag, Ticket, Truck, Zap } from "lucide-react";
 import { CURRENCY } from "@/lib/format";
 
 export const trendingKeywords = [
@@ -20,6 +20,8 @@ export type Promo = {
   /** CSS background (gradient) and text colour for the drawn banner. */
   background: string;
   color: string;
+  /** Large decorative icon drawn on the right of the banner. */
+  icon: LucideIcon;
 };
 
 export const heroSlides: Promo[] = [
@@ -30,6 +32,7 @@ export const heroSlides: Promo[] = [
     href: "/search?keyword=sale",
     background: "linear-gradient(120deg, #ffe0e6 0%, #fff1d6 100%)",
     color: "#7a1a0a",
+    icon: Percent,
   },
   {
     title: "Free Shipping Every Day",
@@ -38,6 +41,7 @@ export const heroSlides: Promo[] = [
     href: "/search?keyword=free+shipping",
     background: "linear-gradient(120deg, #d9f5ec 0%, #e6f0ff 100%)",
     color: "#0b4a3a",
+    icon: Truck,
   },
   {
     title: "Gadget Week",
@@ -46,6 +50,7 @@ export const heroSlides: Promo[] = [
     href: "/search?category=mobiles-gadgets",
     background: "linear-gradient(120deg, #1f2a44 0%, #3b2f63 100%)",
     color: "#ffffff",
+    icon: Laptop,
   },
   {
     title: "Christmas Gift Shop",
@@ -54,6 +59,7 @@ export const heroSlides: Promo[] = [
     href: "/search?keyword=gift",
     background: "linear-gradient(120deg, #b3121b 0%, #e0452b 100%)",
     color: "#ffffff",
+    icon: Gift,
   },
 ];
 
@@ -65,6 +71,7 @@ export const sideBanners: Promo[] = [
     href: "#",
     background: "linear-gradient(120deg, #0b3d91 0%, #1f6fd1 100%)",
     color: "#ffffff",
+    icon: CreditCard,
   },
   {
     title: `Free ${CURRENCY}300 voucher`,
@@ -73,6 +80,7 @@ export const sideBanners: Promo[] = [
     href: "/signup",
     background: "linear-gradient(120deg, #b0127a 0%, #e83e8c 100%)",
     color: "#ffffff",
+    icon: Ticket,
   },
 ];
 

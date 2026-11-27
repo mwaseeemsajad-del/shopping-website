@@ -15,7 +15,7 @@ Next.js 16.4 (App Router, `cacheComponents: true`) · React 19 · TypeScript · 
 
 ## Commands
 - Dev `npm run dev` · Build `npm run build` · Types + lint `npm run check`
-- Screenshot (dev server running) `bash scripts/shot.sh <path> <out.png> [width] [height]` — headless Chrome
+- Screenshot (dev server running) `bash scripts/shot.sh <path> <out.png> [width] [height]` — headless Chrome; widths under ~500px render wrong (Chrome minimum window), use 520 for "mobile".
 
 ## Rules that bite
 - Next 16 differs from training data: check `node_modules/next/dist/docs/` before using an unfamiliar API (see `AGENTS.md`).
