@@ -6,13 +6,16 @@ Read only the notes file the task names. Never explore the tree to find somethin
 |---|---|
 | design tokens, colors, fonts | `src/app/CLAUDE.md` |
 | pages / routes | `src/app/CLAUDE.md` |
+| header, footer, any UI component | `src/components/CLAUDE.md` |
+| products, categories, home banners, cart store, price format | `src/data/CLAUDE.md` |
 | original design reference (Shopee PH look) | `planning/DESIGN.md` (PDF screenshot: do not re-read, tokens already in `globals.css`) |
 
 ## Stack
 Next.js 16.4 (App Router, `cacheComponents: true`) · React 19 · TypeScript · Tailwind CSS v4 · Zustand · embla-carousel-react · lucide-react. Frontend only; no backend yet.
 
 ## Commands
-- Dev `npm run dev` · Build `npm run build` · Lint `npm run lint` · Types `npx tsc --noEmit`
+- Dev `npm run dev` · Build `npm run build` · Types + lint `npm run check`
+- Screenshot (dev server running) `bash scripts/shot.sh <path> <out.png> [width] [height]` — headless Chrome
 
 ## Rules that bite
 - Next 16 differs from training data: check `node_modules/next/dist/docs/` before using an unfamiliar API (see `AGENTS.md`).
