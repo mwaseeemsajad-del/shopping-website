@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(./node_modules/**)",
+      "Read(./.next/**)",
+      "Read(./out/**)",
+      "Read(./package-lock.json)",
+      "Read(./planning/*.pdf)"
+    ]
+  }
+}
